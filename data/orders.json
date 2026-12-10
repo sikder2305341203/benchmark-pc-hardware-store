@@ -1,0 +1,36 @@
+[
+  {
+    "orderNumber": "BM-211068",
+    "status": "Confirmed",
+    "paymentMethod": "PayPal",
+    "customer": {
+      "name": "qwdeqwdfewf2",
+      "email": "rifat@gmail.com",
+      "phone": "wefewfewf",
+      "address": "gvwrgerwgerwgerwgwegr"
+    },
+    "items": [
+      {
+        "productId": "cpu-r5-7600",
+        "name": "AMD Ryzen 5 7600 6-Core Zen 4 Processor",
+        "variant": "AM5",
+        "price": 199,
+        "quantity": 1
+      },
+      {
+        "productId": "psu-seasonic-gx850",
+        "name": "Seasonic FOCUS GX-850 850W 80+ Gold ATX 3.0 PSU",
+        "variant": "850W",
+        "price": 139,
+        "quantity": 1
+      }
+    ],
+    "pricing": {
+      "subtotal": 338,
+      "discount": 0,
+      "shipping": 0,
+      "total": 338
+    },
+    "createdAt": "2026-12-10T18:10:11.068Z"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "kova-ecommerce",
+  "version": "1.0.0",
+  "description": "Full-stack e-commerce web app with React (JS) and Express server.js",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
