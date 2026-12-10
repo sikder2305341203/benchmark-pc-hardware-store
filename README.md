@@ -1,38 +1,26 @@
-# KOVA — E-Commerce Web App (React + JS + `server.js`)
+# BENCHMARK — PC Hardware & Custom System Builder
 
-Full-stack e-commerce storefront built with **React (JavaScript + Vite)** on the frontend and an **Express (`server.js`)** REST API backend.
+**Developed by:** Rifat Sikder
 
-## Project Structure
+A full-stack, international-ready PC hardware e-commerce platform and real-time compatibility engine built with **React (Vite)** on the frontend and **Node.js + Express (`server.js`)** on the backend.
 
-- `server.js` — Express server serving `/api/*` endpoints and the production React build (`client/dist`)
-- `data/products.json` — Seeded 10-product catalog with stock, finishes, specs, and customer reviews
-- `data/store.js` — Catalog persistence, promo code validation, and server-side pricing/tax calculation
-- `client/` — React + Vite JavaScript storefront (`Navbar`, `Hero`, `FilterBar`, `ProductCard`, `ProductModal`, `CartDrawer`, `CheckoutModal`, `OrderLookupModal`, `CartContext`)
+## Key Features
+
+- **Custom PC Builder & Compatibility Engine:** Real-time validation for CPU socket matching (`AM5`, `AM4`, `LGA1700`, `LGA1851`), RAM generation (`DDR5`/`DDR4`), motherboard-to-case form factor clearance, and system PSU wattage headroom.
+- **Dynamic Hardware Storefront:** Filter components by department (`CPU`, `Motherboard`, `GPU`, `RAM`, `Storage`, `PSU`, `Case`), partner brand, stock availability, price sorting, and instant search.
+- **Global Checkout & Order Tracking:** Supports international payment methods (Visa/Mastercard/Amex, PayPal Express, Apple Pay/Google Pay, and Cash on Delivery), promo codes (`WELCOME10`, `BENCHMARK15`, `FREESHIP`), and live order tracking by order number.
+- **Dedicated Admin Back-Office Portal (`/admin`):** Password-protected operations dashboard for adding new hardware SKUs, editing prices/stock/images, tracking revenue telemetry, and managing customer orders with automatic stock deduction and cancellation rollback.
+
+## Project Architecture
+
+- `server.js` — Express REST API backend handling catalog queries, checkout, promo validation, order tracking, and admin CRUD operations.
+- `data/products.json` — Persistent JSON storage for hardware SKUs, technical specs, stock levels, and verified customer reviews.
+- `data/orders.json` — Persistent JSON storage for customer orders, shipping details, and payment records.
+- `client/` — React + Vite storefront (`Navbar`, `Hero`, `FilterBar`, `ProductCard`, `ProductModal`, `PCBuilderModal`, `CartDrawer`, `CheckoutModal`, `OrderLookupModal`, `AdminPortal`).
 
 ## Running Locally
 
-### Install Dependencies (first time)
-```bash
-npm install
-npm --prefix client install
-```
-
-### Option 1: Single server (production bundle)
-```bash
-npm run build
-node server.js
-```
-Open `http://localhost:3001`.
-
-### Option 2: Development mode (API + Vite HMR)
-```bash
-npm run dev
-```
-- Frontend: `http://localhost:5173` (proxies `/api` to `http://localhost:3001`)
-- Backend API: `http://localhost:3001`
-
-## Demo Promo Codes
-
-- `WELCOME10` — 10% off any order
-- `KOVA20` — 20% off orders of $150+
-- `FREESHIP` — Free express shipping on any order
+1. **Install Dependencies:**
+   ```bash
+   npm install
+   npm --prefix client install
